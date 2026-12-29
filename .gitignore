@@ -1,0 +1,11 @@
+# Generated single-file build (index.html with all assets inlined; recreate when needed)
+repair-tech-construction-website.html
+.trae-html-share-packages/
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
